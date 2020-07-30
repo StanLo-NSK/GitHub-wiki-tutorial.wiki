@@ -2,6 +2,8 @@ Welcome to the GitHub-wiki-tutorial wiki!
 
 These are just some examples of MarkDown from my drafts.
 
+[//]: # (And here's a small change to test pushing local changes to the remote!)
+<!--- another comment -->
 ---
 Example numbered list:
 1. bla-bla-ble
